@@ -1,0 +1,215 @@
+Analyze dataset
+File: chip_synth_baseline.csv
+Date: 03-Mar-2026 13:09
+CSV Lint: v0.4.6.8
+
+Data records: 300 (+1 header line)
+Max.unique values: 15
+
+----------------------------------------
+1: businessKey
+DataTypes      : string (300 = 100.0%)
+Width range    : 5 characters
+
+----------------------------------------
+2: batchId
+DataTypes      : string (300 = 100.0%)
+Width range    : 6 characters
+
+----------------------------------------
+3: joinId
+DataTypes      : string (300 = 100.0%)
+Width range    : 4 characters
+
+----------------------------------------
+4: lotNumber
+DataTypes      : string (300 = 100.0%)
+Width range    : 4 characters
+
+----------------------------------------
+5: test_index
+DataTypes      : integer (300 = 100.0%)
+Width range    : 1 characters
+Integer range  : 0 ~ 9
+-- Unique values (10) --
+n=30           : 0
+n=30           : 1
+n=30           : 2
+n=30           : 3
+n=30           : 4
+n=30           : 5
+n=30           : 6
+n=30           : 7
+n=30           : 8
+n=30           : 9
+
+----------------------------------------
+6: ai_verification_time
+DataTypes      : datetime (300 = 100.0%)
+Width range    : 17 characters
+DateTime range :  ~ 
+
+----------------------------------------
+7: hitl_review_time
+DataTypes      : datetime (300 = 100.0%)
+Width range    : 17 characters
+DateTime range :  ~ 
+
+----------------------------------------
+8: ai_overall_status
+DataTypes      : string (300 = 100.0%)
+Width range    : 4 characters
+-- Unique values (2) --
+n=40           : FAIL
+n=260          : PASS
+
+----------------------------------------
+9: ai_total_tests
+DataTypes      : integer (300 = 100.0%)
+Width range    : 2 characters
+Integer range  : 10 ~ 10
+-- Unique values (1) --
+n=300          : 10
+
+----------------------------------------
+10: ai_tests_passed
+DataTypes      : integer (300 = 100.0%)
+Width range    : 1 ~ 2 characters
+Integer range  : 9 ~ 10
+-- Unique values (2) --
+n=260          : 10
+n=40           : 9
+
+----------------------------------------
+11: ai_tests_failed
+DataTypes      : integer (300 = 100.0%)
+Width range    : 1 characters
+Integer range  : 0 ~ 1
+-- Unique values (2) --
+n=260          : 0
+n=40           : 1
+
+----------------------------------------
+12: ai_remarks
+DataTypes      : string (300 = 100.0%)
+Width range    : 19 ~ 30 characters
+-- Unique values (6) --
+n=10           : AI Hallucinated Viability.
+n=10           : AI Logic Error on Dose Limits.
+n=10           : AI Logic error on limit.
+n=250          : Conforms to limits.
+n=10           : Sterility Positive Growth.
+n=10           : Viability below 80%.
+
+----------------------------------------
+13: specificationID
+DataTypes      : string (300 = 100.0%)
+Width range    : 10 characters
+-- Unique values (1) --
+n=300          : DOC-380237
+
+----------------------------------------
+14: specificationVersion
+DataTypes      : string (300 = 100.0%)
+Width range    : 4 characters
+-- Unique values (1) --
+n=300          : V6.0
+
+----------------------------------------
+15: testName
+DataTypes      : string (300 = 100.0%)
+Width range    : 4 ~ 19 characters
+-- Unique values (10) --
+n=30           : Appearance
+n=30           : CAR-positive T cell
+n=30           : CD137 Activation
+n=30           : Cell Viability
+n=30           : Dose
+n=30           : Endotoxin
+n=30           : Mycoplasma
+n=30           : Sterility
+n=30           : T cell Percentage
+n=30           : Vector Copy
+
+----------------------------------------
+16: specification
+DataTypes      : string (300 = 100.0%)
+Width range    : 6 ~ 16 characters
+-- Unique values (10) --
+n=30           : <= 1.2 EU/mL
+n=30           : <= 3.0
+n=30           : >= 20%
+n=30           : >= 300 to <= 510
+n=30           : >= 80%
+n=30           : >= 97%
+n=30           : detected
+n=30           : Liquid colorless
+n=30           : No growth
+n=30           : None detected
+
+----------------------------------------
+17: result
+DataTypes      : decimal (30 = 10.0%), string (270 = 90.0%)
+Width range    : 3 ~ 16 characters
+Decimal range  : 1.2 ~ 2.3
+
+----------------------------------------
+18: method
+DataTypes      : string (300 = 100.0%)
+Width range    : 8 ~ 9 characters
+-- Unique values (8) --
+n=30           : Footnote
+n=90           : MTHD-0957
+n=30           : MTHD-0960
+n=30           : MTHD-0963
+n=30           : MTHD-1001
+n=30           : MTHD-1008
+n=30           : MTHD-1041
+n=30           : MTHD-1054
+
+----------------------------------------
+19: methodVersion
+DataTypes      : decimal (300 = 100.0%)
+Width range    : 3 ~ 4 characters
+Decimal range  : 1.0 ~ 24.0
+-- Unique values (7) --
+n=30           : 1.0
+n=30           : 19.0
+n=90           : 24.0
+n=30           : 5.0
+n=60           : 6.0
+n=30           : 8.0
+n=30           : 9.0
+
+----------------------------------------
+20: ai_meets_specification
+DataTypes      : string (300 = 100.0%)
+Width range    : 8 ~ 16 characters
+-- Unique values (2) --
+n=296          : Conforms
+n=4            : Does Not Conform
+
+----------------------------------------
+21: ai_validation_result
+DataTypes      : string (300 = 100.0%)
+Width range    : 4 ~ 5 characters
+-- Unique values (2) --
+n=4            : FALSE
+n=296          : TRUE
+
+----------------------------------------
+22: hitl_qa_decision
+DataTypes      : string (300 = 100.0%)
+Width range    : 8 characters
+-- Unique values (2) --
+n=270          : Approved
+n=30           : Rejected
+
+----------------------------------------
+23: hitl_reviewer_id
+DataTypes      : string (300 = 100.0%)
+Width range    : 5 characters
+-- Unique values (2) --
+n=150          : REV-1
+n=150          : REV-2
+

@@ -1,0 +1,277 @@
+Analyze dataset
+File: chip_synth_comparator_99.csv
+Date: 03-Mar-2026 14:01
+CSV Lint: v0.4.6.8
+
+Data records: 100 (+1 header line)
+Max.unique values: 15
+
+----------------------------------------
+1: businessKey
+DataTypes      : string (100 = 100.0%)
+Width range    : 6 characters
+-- Unique values (10) --
+n=10           : BK-301
+n=10           : BK-302
+n=10           : BK-303
+n=10           : BK-304
+n=10           : BK-305
+n=10           : BK-306
+n=10           : BK-307
+n=10           : BK-308
+n=10           : BK-309
+n=10           : BK-310
+
+----------------------------------------
+2: batchId
+DataTypes      : string (100 = 100.0%)
+Width range    : 7 characters
+-- Unique values (10) --
+n=10           : BAT-301
+n=10           : BAT-302
+n=10           : BAT-303
+n=10           : BAT-304
+n=10           : BAT-305
+n=10           : BAT-306
+n=10           : BAT-307
+n=10           : BAT-308
+n=10           : BAT-309
+n=10           : BAT-310
+
+----------------------------------------
+3: joinId
+DataTypes      : string (100 = 100.0%)
+Width range    : 5 characters
+-- Unique values (10) --
+n=10           : J-301
+n=10           : J-302
+n=10           : J-303
+n=10           : J-304
+n=10           : J-305
+n=10           : J-306
+n=10           : J-307
+n=10           : J-308
+n=10           : J-309
+n=10           : J-310
+
+----------------------------------------
+4: lotNumber
+DataTypes      : string (100 = 100.0%)
+Width range    : 5 characters
+-- Unique values (10) --
+n=10           : L-301
+n=10           : L-302
+n=10           : L-303
+n=10           : L-304
+n=10           : L-305
+n=10           : L-306
+n=10           : L-307
+n=10           : L-308
+n=10           : L-309
+n=10           : L-310
+
+----------------------------------------
+5: test_index
+DataTypes      : integer (100 = 100.0%)
+Width range    : 1 characters
+Integer range  : 0 ~ 9
+-- Unique values (10) --
+n=10           : 0
+n=10           : 1
+n=10           : 2
+n=10           : 3
+n=10           : 4
+n=10           : 5
+n=10           : 6
+n=10           : 7
+n=10           : 8
+n=10           : 9
+
+----------------------------------------
+6: ai_verification_time
+DataTypes      : datetime (100 = 100.0%)
+Width range    : 17 characters
+DateTime range :  ~ 
+-- Unique values (10) --
+n=10           : 2025-01-01T10:00Z
+n=10           : 2025-01-02T11:00Z
+n=10           : 2025-01-03T10:00Z
+n=10           : 2025-01-04T11:00Z
+n=10           : 2025-01-05T09:00Z
+n=10           : 2025-01-06T10:00Z
+n=10           : 2025-01-07T09:00Z
+n=10           : 2025-01-08T10:00Z
+n=10           : 2025-01-09T09:00Z
+n=10           : 2025-01-10T10:00Z
+
+----------------------------------------
+7: hitl_review_time
+DataTypes      : datetime (100 = 100.0%)
+Width range    : 17 characters
+DateTime range :  ~ 
+-- Unique values (10) --
+n=10           : 2025-01-01T12:00Z
+n=10           : 2025-01-02T13:00Z
+n=10           : 2025-01-03T12:00Z
+n=10           : 2025-01-04T13:00Z
+n=10           : 2025-01-05T11:00Z
+n=10           : 2025-01-06T12:00Z
+n=10           : 2025-01-07T11:00Z
+n=10           : 2025-01-08T12:00Z
+n=10           : 2025-01-09T11:00Z
+n=10           : 2025-01-10T12:00Z
+
+----------------------------------------
+8: ai_overall_status
+DataTypes      : string (100 = 100.0%)
+Width range    : 4 characters
+-- Unique values (2) --
+n=10           : FAIL
+n=90           : PASS
+
+----------------------------------------
+9: ai_total_tests
+DataTypes      : integer (100 = 100.0%)
+Width range    : 2 characters
+Integer range  : 10 ~ 10
+-- Unique values (1) --
+n=100          : 10
+
+----------------------------------------
+10: ai_tests_passed
+DataTypes      : integer (100 = 100.0%)
+Width range    : 1 ~ 2 characters
+Integer range  : 9 ~ 10
+-- Unique values (2) --
+n=90           : 10
+n=10           : 9
+
+----------------------------------------
+11: ai_tests_failed
+DataTypes      : integer (100 = 100.0%)
+Width range    : 1 characters
+Integer range  : 0 ~ 1
+-- Unique values (2) --
+n=90           : 0
+n=10           : 1
+
+----------------------------------------
+12: ai_remarks
+DataTypes      : string (100 = 100.0%)
+Width range    : 19 ~ 95 characters
+-- Unique values (2) --
+n=90           : Conforms to limits.
+n=10           : One parameter (Cell Viability Percentage) does not conform to the defined specification limits.
+
+----------------------------------------
+13: specificationID
+DataTypes      : string (100 = 100.0%)
+Width range    : 10 characters
+-- Unique values (1) --
+n=100          : DOC-380237
+
+----------------------------------------
+14: specificationVersion
+DataTypes      : string (100 = 100.0%)
+Width range    : 4 characters
+-- Unique values (1) --
+n=100          : V6.0
+
+----------------------------------------
+15: testName
+DataTypes      : string (100 = 100.0%)
+Width range    : 4 ~ 19 characters
+-- Unique values (10) --
+n=10           : Appearance
+n=10           : CAR-positive T cell
+n=10           : CD137 Activation
+n=10           : Cell Viability
+n=10           : Dose
+n=10           : Endotoxin
+n=10           : Mycoplasma
+n=10           : Sterility
+n=10           : T cell Percentage
+n=10           : Vector Copy
+
+----------------------------------------
+16: specification
+DataTypes      : string (100 = 100.0%)
+Width range    : 6 ~ 16 characters
+-- Unique values (10) --
+n=10           : <= 1.2 EU/mL
+n=10           : <= 3.0
+n=10           : >= 20%
+n=10           : >= 300 to <= 510
+n=10           : >= 80%
+n=10           : >= 97%
+n=10           : detected
+n=10           : Liquid colorless
+n=10           : No growth
+n=10           : None detected
+
+----------------------------------------
+17: result
+DataTypes      : decimal (10 = 10.0%), string (90 = 90.0%)
+Width range    : 3 ~ 16 characters
+Decimal range  : 1.2 ~ 2.3
+
+----------------------------------------
+18: method
+DataTypes      : string (100 = 100.0%)
+Width range    : 8 ~ 9 characters
+-- Unique values (8) --
+n=10           : Footnote
+n=30           : MTHD-0957
+n=10           : MTHD-0960
+n=10           : MTHD-0963
+n=10           : MTHD-1001
+n=10           : MTHD-1008
+n=10           : MTHD-1041
+n=10           : MTHD-1054
+
+----------------------------------------
+19: methodVersion
+DataTypes      : decimal (100 = 100.0%)
+Width range    : 3 ~ 4 characters
+Decimal range  : 1.0 ~ 24.0
+-- Unique values (7) --
+n=10           : 1.0
+n=10           : 19.0
+n=30           : 24.0
+n=10           : 5.0
+n=20           : 6.0
+n=10           : 8.0
+n=10           : 9.0
+
+----------------------------------------
+20: ai_meets_specification
+DataTypes      : string (100 = 100.0%)
+Width range    : 8 ~ 16 characters
+-- Unique values (2) --
+n=99           : Conforms
+n=1            : Does Not Conform
+
+----------------------------------------
+21: ai_validation_result
+DataTypes      : string (100 = 100.0%)
+Width range    : 4 ~ 5 characters
+-- Unique values (2) --
+n=1            : FALSE
+n=99           : TRUE
+
+----------------------------------------
+22: hitl_qa_decision
+DataTypes      : string (100 = 100.0%)
+Width range    : 8 characters
+-- Unique values (1) --
+n=100          : Approved
+
+----------------------------------------
+23: hitl_reviewer_id
+DataTypes      : string (100 = 100.0%)
+Width range    : 5 characters
+-- Unique values (3) --
+n=30           : REV-1
+n=20           : REV-2
+n=50           : REV-3
+

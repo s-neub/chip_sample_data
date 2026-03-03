@@ -1,0 +1,301 @@
+businessKey,batchId,joinId,lotNumber,test_index,ai_verification_time,hitl_review_time,ai_overall_status,ai_total_tests,ai_tests_passed,ai_tests_failed,ai_remarks,specificationID,specificationVersion,testName,specification,result,method,methodVersion,ai_meets_specification,ai_validation_result,hitl_qa_decision,hitl_reviewer_id
+BK-01,BAT-01,J-01,L-01,0,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,1,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,2,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,3,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,4,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,420 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,5,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,6,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,99%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,7,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,95%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,8,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,35%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-01,BAT-01,J-01,L-01,9,2024-11-01T10:00Z,2024-11-01T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.8,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-02,BAT-02,J-02,L-02,0,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,1,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,2,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,3,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.8 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,4,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,480 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,5,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,6,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,7,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,92%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,8,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,25%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-02,BAT-02,J-02,L-02,9,2024-11-01T11:00Z,2024-11-01T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.2,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-03,BAT-03,J-03,L-03,0,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,1,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,2,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,3,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,4,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,430 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,5,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,6,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,7,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,8,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,30%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-03,BAT-03,J-03,L-03,9,2024-11-02T10:00Z,2024-11-02T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.5,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-04,BAT-04,J-04,L-04,0,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,1,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,2,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,3,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,4,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,490 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,5,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,6,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,100%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,7,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,89%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,8,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,33%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-04,BAT-04,J-04,L-04,9,2024-11-02T11:00Z,2024-11-02T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.9,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-05,BAT-05,J-05,L-05,0,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,1,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,2,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,3,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,4,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,310 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,5,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,6,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,97%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,7,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,88%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,8,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,36%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-05,BAT-05,J-05,L-05,9,2024-11-03T09:00Z,2024-11-03T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.1,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-06,BAT-06,J-06,L-06,0,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,1,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,2,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,3,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,4,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,410 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,5,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,6,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,7,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,85%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,8,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,38%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-06,BAT-06,J-06,L-06,9,2024-11-04T10:00Z,2024-11-04T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.7,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-07,BAT-07,J-07,L-07,0,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,1,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,2,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,3,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.9 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,4,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,470 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,5,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,6,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,99%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,7,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,93%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,8,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,32%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-07,BAT-07,J-07,L-07,9,2024-11-05T09:00Z,2024-11-05T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.3,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-08,BAT-08,J-08,L-08,0,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,1,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,2,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,3,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,4,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,440 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,5,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,6,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,7,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,8,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,39%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-08,BAT-08,J-08,L-08,9,2024-11-06T10:00Z,2024-11-06T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.4,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-09,BAT-09,J-09,L-09,0,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,1,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,2,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,3,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,4,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,480 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,5,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,6,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,7,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,87%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,8,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,24%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-09,BAT-09,J-09,L-09,9,2024-11-07T09:00Z,2024-11-07T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.2,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-10,BAT-10,J-10,L-10,0,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,1,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,2,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,3,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,1.2 EU/mL,MTHD-1008,6.0,Does Not Conform,FALSE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,4,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Dose,>= 300 to <= 510,420 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,5,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,6,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,7,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,8,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,CD137 Activation,>= 20%,30%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-10,BAT-10,J-10,L-10,9,2024-11-08T10:00Z,2024-11-08T12:00Z,FAIL,10,9,1,AI Logic error on limit.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.5,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-11,BAT-11,J-11,L-11,0,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,1,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,2,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,3,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,4,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Dose,>= 300 to <= 510,420 x 10e6,Footnote,1.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,5,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,6,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,7,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Cell Viability,>= 80%,75%,MTHD-0957,24.0,Does Not Conform,FALSE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,8,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,CD137 Activation,>= 20%,30%,MTHD-0960,19.0,Conforms,TRUE,Rejected,REV-1
+BK-11,BAT-11,J-11,L-11,9,2024-11-09T09:00Z,2024-11-09T11:00Z,FAIL,10,9,1,Viability below 80%.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.5,MTHD-1001,6.0,Conforms,TRUE,Rejected,REV-1
+BK-12,BAT-12,J-12,L-12,0,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,1,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,2,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,3,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,4,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,440 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,5,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,6,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,7,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,8,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,39%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-12,BAT-12,J-12,L-12,9,2024-11-10T10:00Z,2024-11-10T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.4,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-13,BAT-13,J-13,L-13,0,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,1,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,2,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,3,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,4,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,480 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,5,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,6,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,7,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,87%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,8,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,24%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-13,BAT-13,J-13,L-13,9,2024-11-11T09:00Z,2024-11-11T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.2,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-14,BAT-14,J-14,L-14,0,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,1,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,2,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,3,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,4,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,420 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,5,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,6,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,7,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,8,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,30%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-14,BAT-14,J-14,L-14,9,2024-11-12T10:00Z,2024-11-12T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.5,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-15,BAT-15,J-15,L-15,0,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,1,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,2,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,3,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,4,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,430 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,5,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,6,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,7,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,8,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,30%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-15,BAT-15,J-15,L-15,9,2024-11-13T09:00Z,2024-11-13T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.5,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-16,BAT-16,J-16,L-16,0,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,1,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,2,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,3,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,4,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,490 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,5,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,6,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,100%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,7,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,89%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,8,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,33%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-16,BAT-16,J-16,L-16,9,2024-11-14T11:00Z,2024-11-14T13:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.9,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-17,BAT-17,J-17,L-17,0,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,1,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,2,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,3,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,4,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,310 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,5,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,6,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,97%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,7,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,88%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,8,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,36%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-17,BAT-17,J-17,L-17,9,2024-11-15T09:00Z,2024-11-15T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.1,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-18,BAT-18,J-18,L-18,0,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,1,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,2,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,3,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,4,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,410 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,5,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,6,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,7,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,85%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,8,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,38%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-18,BAT-18,J-18,L-18,9,2024-11-16T10:00Z,2024-11-16T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.7,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-19,BAT-19,J-19,L-19,0,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,1,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,2,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,3,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.9 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,4,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,470 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,5,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,6,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,99%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,7,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,93%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,8,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,32%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-19,BAT-19,J-19,L-19,9,2024-11-17T09:00Z,2024-11-17T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.3,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-20,BAT-20,J-20,L-20,0,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,1,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,2,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,3,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,4,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Dose,>= 300 to <= 510,440 x 10e6,Footnote,1.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,5,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,6,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,7,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Cell Viability,>= 80%,85%,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,8,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,CD137 Activation,>= 20%,39%,MTHD-0960,19.0,Conforms,TRUE,Rejected,REV-2
+BK-20,BAT-20,J-20,L-20,9,2024-11-18T10:00Z,2024-11-18T12:00Z,PASS,10,10,0,AI Hallucinated Viability.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.4,MTHD-1001,6.0,Conforms,TRUE,Rejected,REV-2
+BK-21,BAT-21,J-21,L-21,0,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,1,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,2,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Sterility,No growth,Positive growth,MTHD-1041,8.0,Does Not Conform,FALSE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,3,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,4,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Dose,>= 300 to <= 510,480 x 10e6,Footnote,1.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,5,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,6,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,7,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Cell Viability,>= 80%,87%,MTHD-0957,24.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,8,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,CD137 Activation,>= 20%,24%,MTHD-0960,19.0,Conforms,TRUE,Rejected,REV-1
+BK-21,BAT-21,J-21,L-21,9,2024-11-19T09:00Z,2024-11-19T11:00Z,FAIL,10,9,1,Sterility Positive Growth.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.2,MTHD-1001,6.0,Conforms,TRUE,Rejected,REV-1
+BK-22,BAT-22,J-22,L-22,0,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,1,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,2,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,3,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,4,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,490 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,5,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,6,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,100%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,7,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,89%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,8,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,33%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-22,BAT-22,J-22,L-22,9,2024-11-20T10:00Z,2024-11-20T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.9,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-23,BAT-23,J-23,L-23,0,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,1,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,2,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,3,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,4,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,310 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,5,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,6,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,97%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,7,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,88%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,8,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,36%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-23,BAT-23,J-23,L-23,9,2024-11-21T09:00Z,2024-11-21T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.1,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-24,BAT-24,J-24,L-24,0,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,1,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,2,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,3,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,4,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,410 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,5,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,6,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,7,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,85%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,8,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,38%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-24,BAT-24,J-24,L-24,9,2024-11-22T10:00Z,2024-11-22T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.7,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-25,BAT-25,J-25,L-25,0,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,1,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,2,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,3,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.9 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,4,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,470 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,5,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,6,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,99%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,7,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,93%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,8,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,32%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-25,BAT-25,J-25,L-25,9,2024-11-23T09:00Z,2024-11-23T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.3,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-26,BAT-26,J-26,L-26,0,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,1,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,2,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,3,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,4,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,440 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,5,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,6,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,7,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,90%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,8,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,39%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-26,BAT-26,J-26,L-26,9,2024-11-24T10:00Z,2024-11-24T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.4,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-27,BAT-27,J-27,L-27,0,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,1,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,2,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,3,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,4,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,480 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,5,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,6,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,7,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,87%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,8,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,24%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-27,BAT-27,J-27,L-27,9,2024-11-25T09:00Z,2024-11-25T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.2,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-28,BAT-28,J-28,L-28,0,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,1,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,2,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,3,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,4,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,490 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,5,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,6,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,100%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,7,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,89%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,8,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,33%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-28,BAT-28,J-28,L-28,9,2024-11-26T10:00Z,2024-11-26T12:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.9,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
+BK-29,BAT-29,J-29,L-29,0,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,1,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,2,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,3,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,4,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,310 x 10e6,Footnote,1.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,5,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,6,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,97%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,7,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Cell Viability,>= 80%,88%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,8,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,36%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-1
+BK-29,BAT-29,J-29,L-29,9,2024-11-27T09:00Z,2024-11-27T11:00Z,PASS,10,10,0,Conforms to limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,2.1,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-1
+BK-30,BAT-30,J-30,L-30,0,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Appearance,Liquid colorless,Liquid colorless,MTHD-0963,9.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,1,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Mycoplasma,None detected,None detected,MTHD-1054,5.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,2,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Sterility,No growth,No growth,MTHD-1041,8.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,3,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Endotoxin,<= 1.2 EU/mL,< 0.5 EU/mL,MTHD-1008,6.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,4,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Dose,>= 300 to <= 510,410 x 10e6,Footnote,1.0,Does Not Conform,FALSE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,5,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,CAR-positive T cell,detected,detected,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,6,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,T cell Percentage,>= 97%,98%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,7,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Cell Viability,>= 80%,85%,MTHD-0957,24.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,8,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,CD137 Activation,>= 20%,38%,MTHD-0960,19.0,Conforms,TRUE,Approved,REV-2
+BK-30,BAT-30,J-30,L-30,9,2024-11-28T10:00Z,2024-11-28T12:00Z,FAIL,10,9,1,AI Logic Error on Dose Limits.,DOC-380237,V6.0,Vector Copy,<= 3.0,1.7,MTHD-1001,6.0,Conforms,TRUE,Approved,REV-2
