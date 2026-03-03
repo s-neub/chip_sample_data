@@ -1,0 +1,13 @@
+Processing Stage,Source of Discrepancy / Complexity,Description,Impact on Monitored Outcomes (Aggregate)
+Pre-Processing,PDF Text & Table Extraction,"Relies on pdfplumber with fallbacks. If boundaries/headers are misread, Claude gets garbage text.","Monitor 2 (Performance): Drops. The AI will output ""Does Not Conform"" due to bad data, while the Human QA will approve the actual document.
+
+Monitor 1 (Stability): Drifts if a new, unreadable PDF template is introduced to production."
+Pre-Processing,Intelligent Document Routing,Spec selection relies on date math. A logic failure feeds Claude the wrong rulebook (Spec Version).,"Monitor 2 (Performance): Drops. The AI validates against the wrong rules, generating false fails/passes compared to the Human QA."
+Pre-Processing,Blank Document Fallback,"If extraction fails entirely, the system bypasses Claude and outputs a hardcoded ""blank"" JSON.","Monitor 1 (Stability): An influx of hardcoded responses severely skews the AI's output distribution.
+
+Monitor 2 (Performance): Automatic mismatch with the Human QA, lowering concordance."
+Claude (LLM),Prompt Adherence (JSON),"Claude wraps its response in markdown (```json), or includes conversational text.","Data Pipeline Impact: If post-processing fails to strip this, the code crashes. This results in missing AI outputs (Nulls) for that batch, breaking the 1-to-1 comparison for the monitors."
+Claude (LLM),Complex Logic & Math Errors,"AI struggles calculating precise dates (leap years) or numeric ranges (e.g., $97\% \ge 80\%$).",Monitor 2 (Performance): Drops. The AI incorrectly fails a test that the Human QA correctly passes.
+Claude (LLM),Instruction Drift / Hallucination,Claude pulls from the wrong column (Parameter vs. Attribute) or hallucinates in the remarks field.,Monitor 2 (Performance): Drops. Misaligned attributes lead to incorrect AI evaluations compared to the Human's ground truth.
+Post-Processing,JSON Parsing & Stripping,Python wrapper forcefully strips formatting and parses the text into a JSON object.,"Data Pipeline Impact: Similar to prompt adherence, a crash here means no AI categorical label is generated to compare against the HITL label."
+Post-Processing,Metadata Injection,Code overwrites fields like verification_time after the LLM runs.,"Negligible Impact: As long as the wrapper does not overwrite the specific categorical fields (overallStatus, meetsSpecification), the 3 core monitors are unaffected."
