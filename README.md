@@ -1,6 +1,6 @@
-# &lt;span style="color: #006630;"&gt;BMS CHIP: Document Verification Monitoring Setup&lt;/span&gt;
+# BMS CHIP: Document Verification Monitoring Setup
 
-&lt;img src="https://www.google.com/search?q=https://fonts.gstatic.com/s/i/short-term/release/materialsymbolsoutlined/info/default/48px.svg" width="24" height="24" /&gt; **Overview**
+### **Overview**
 
 Welcome to the ModelOp repository for the BMS Cell Therapy Decision Engine (CHIP). This repository contains the reference schema, synthetic dataset examples, and step-by-step instructions required to establish automated, out-of-the-box (OOTB) governance monitors for your Claude 3 Sonnet implementation.
 
@@ -27,9 +27,11 @@ To ensure data integrity and avoid duplicating complex ETL (Extract, Transform, 
 
 Instead, your team will need to land the Claude AI outputs and the HITL Camunda decisions into a **single, directly queryable endpoint** (such as an S3 Parquet file or an Amazon Redshift SQL table).
 
-**The Flattened Schema Requirement:**Because Claude's native output contains nested JSON arrays (e.g., the `analyses` array for individual tests), this data must be flattened. **Each row in your target table must represent one specific test within a batch.** The document-level summary data and human decisions should be duplicated across the rows for that specific document.
+**The Flattened Schema Requirement:** Because Claude's native output contains nested JSON arrays (e.g., the `analyses` array for individual tests), this data must be flattened. **Each row in your target table must represent one specific test within a batch.** The document-level summary data and human decisions should be duplicated across the rows for that specific document.
 
 Please thoroughly review the **`SCHEMA.md`** file in this repository for the exact required column names and categorical data types. You can use the provided `.csv` files as a literal example of how your final S3/SQL table should look.
+
+---
 
 ### Getting Started: Your 3-Step Setup
 
@@ -52,7 +54,9 @@ With your implementation registered and your data mapped, you will configure you
 
 - **Video Guide:** [Configuring and Running Monitors](https://modelop-ai-governance.wistia.com/medias/a9anjcf2q3 "null")
 
-**Your 3 Target Monitors:**
+---
+
+### **Your 3 Target Monitors:**
 
 1. **Monitor 1: Model Output Stability (PSI) Monitor**
 
@@ -63,6 +67,8 @@ With your implementation registered and your data mapped, you will configure you
 3. **Monitor 3: QA Calibration (Human Ground Truth) - Stability Monitor**
 
     - *Purpose:* Ensures human QA rejection rates remain consistent over time to detect any "policy drift" or reviewer fatigue. (Compares historical Human decisions vs. recent Human decisions).
+
+---
 
 ### Support
 
